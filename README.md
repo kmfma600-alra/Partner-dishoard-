@@ -1,0 +1,7 @@
+# من Supabase (Project Settings > API)
+NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
+SUPABASE_SERVICE_ROLE_KEY=YOUR_SUPABASE_SERVICE_KEY
+
+# من Resend (API Keys)
+RESEND_API_KEY=YOUR_RESEND_API_KEY
+RESEND_FROM_EMAIL=onboarding@resend.dev # أو بريدك الذي تم التحقق منه
